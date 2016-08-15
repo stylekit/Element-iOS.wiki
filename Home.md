@@ -4,7 +4,7 @@ Welcome to the Element-iOS wiki!
 - Styles that query a cache. To speed up style retrieval
 - Struct, Enum, and if let style code. Figure out why nil coalescing is so bad
 - Read more books from objc.io to include more syntactic swift sugar
-- Dedicated Libs: SVGLib-iOS, EventLib-iOS, AnimLib-iOS, GraphicsLib-iOS
+- Dedicated iOS Lib: swift-utils-iOS
 
 ## GraphicDrawing research:
 

@@ -8,6 +8,7 @@ Welcome to the Element-iOS wiki!
 - Dedicated iOS Utils Lib: swift-utils-iOS (svg,graphics,event,file - not array and math etc)
 - Use cocoaPods from the start (research required)
 - Use .framework from the start (this will likely speed up build times) (research required)
+- override var's for OOP getters and setters
 
 ## GraphicDrawing research:
 

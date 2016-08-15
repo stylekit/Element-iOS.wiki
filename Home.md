@@ -6,5 +6,8 @@ Welcome to the Element-iOS wiki!
 Drawing in UIView:
 
 ```swift
-UIGraphicsGetCurrentContext()
+override drawRect(){
+	let context = UIGraphicsGetCurrentContext()
+}
+
 ```

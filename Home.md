@@ -1,5 +1,11 @@
 Welcome to the Element-iOS wiki!
 
+## Goals for Element-iOS:
+- Styles that query a cache. To speed up style retrieval
+- Struct, Enum, and if let style code. Figure out why nil coalescing is so bad
+- Read more books from objc.io to include more syntactic swift sugar
+
+## GraphicDrawing research:
 
 - UIView is always using CoreAnimation backing instead of the three modes that NSView supports
 

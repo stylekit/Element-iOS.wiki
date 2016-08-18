@@ -87,6 +87,7 @@ some obj-c example:
 ```
 
 ## For loop alternative for swift3 (using while):
+```swift
 //Continue won't work with the bellow:
 var i = 0
 while i < N {
@@ -97,11 +98,25 @@ if(i < N)
 /* loop terminated early */
 else
 /* loop completed */
+```
 
 //enumerate:
 for (index, value) in shoppingList.enumerate() {
     print("Item \(index + 1): \(value)")
 }
+
+//repeat while:
+
+```swift
+var size = 10
+repeat {
+    // Increment.
+    size++
+
+    // Print the value.
+    print(size)
+} while size < 16
+```
 
 ## Map, filter, reduce (there is also other higher-functions like: flatMap)
 **map**: Map is the function we just saw, which allows you to to operate over the elements of a collection and then return a new array with the results.

@@ -98,7 +98,12 @@ if(i < N)
 else
 /* loop completed */
 
-## Map, filter, reduce
+//enumerate:
+for (index, value) in shoppingList.enumerate() {
+    print("Item \(index + 1): \(value)")
+}
+
+## Map, filter, reduce (there is also other higher-functions like: flatMap)
 **map**: Map is the function we just saw, which allows you to to operate over the elements of a collection and then return a new array with the results.
 
 **filter**: The filter function will take a function that returns a boolean. You will decide what objects should be part of the new array and which ones won’t. For example, if you have an array of numbers that go from 1 to 200 sequentially, you can filter the array to return a new one that contains only even numbers.

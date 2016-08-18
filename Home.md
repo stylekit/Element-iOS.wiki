@@ -85,3 +85,16 @@ some obj-c example:
  //Draw it
  CGContextFillPath(context);
 ```
+
+## For loop alternative for swift3 (using while):
+//Continue won't work with the bellow:
+var i = 0
+while i < N {
+  if predicate(i) break
+  i += 1
+}
+if(i < N)
+/* loop terminated early */
+else
+/* loop completed */
+

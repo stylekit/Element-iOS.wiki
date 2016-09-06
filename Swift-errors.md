@@ -1,0 +1,1 @@
+Use throws error when a method can fail in more than one way. Why? because you get rich feedback with custom error messages. And you dont have to use print to log what has happened. 

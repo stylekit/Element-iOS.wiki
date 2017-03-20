@@ -1,6 +1,5 @@
 ### Notes on implementing style-manager optimization:
 
-
 - Binary search
 
 - Binary search trees

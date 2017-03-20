@@ -1,4 +1,4 @@
-Notes one graphics lib for iOS: 
+### Notes one graphics lib for iOS: 
 
 - the truth is that you need a decorator style system to avoid too many concrete classes
 
@@ -6,6 +6,21 @@ Notes one graphics lib for iOS:
 
 - your new code that can reach protocol from shallow super type is cool
 
-- Graphics has _draw and _style which you override in subType
-
 - Decorator isn't too bad for value types as you can always copy vars to a new instance with less decoration if an instance gets too much decoration
+
+### Wants:
+
+- `addSubView(Graphic())//draw on init`
+
+- init colors via: `.blue,.red,`
+
+- init gradients via: `.redBlue`
+
+- init gradients via: NSColor.blue.to(.red)//gradient
+
+- init RectGraphic via: `CGRect(0,0,100,100).graphic.fill(.red).line(.blue,10)`
+
+- init CircGraphic via: `CGEllipse(0,0,100,100).graphic`
+
+- init RoundRectGraphic via: `CGRect(0,0,100,100).graphic.fillet(20)`
+

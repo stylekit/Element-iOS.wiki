@@ -16,7 +16,7 @@
 
 - init gradients via: `.redBlue`
 
-- init gradients via: NSColor.blue.to(.red)//gradient
+- init gradients via: `NSColor.blue.to(.red)//gradient`
 
 - init RectGraphic via: `CGRect(0,0,100,100).graphic.fill(.red).stroke(.blue,10)`
 
@@ -28,4 +28,10 @@
 
 - init PathGraphic via: `Path([.mt,.lt],[0,0,40,40]).graphic.stroke(.blue,10)`
 
-- init DropShadow via: CGRect(100,100).fill(.orange).dropShadow()//Blue rect with default dropshadow applied
+- init DropShadow via: `CGRect(100,100).fill(.orange).dropShadow//Blue rect with default dropshadow applied`
+
+- init svg: `"~/Desktop/test.svg".svg.graphic.fill(.blue).stroke(.red,10).dropShadow //overrides SVG style properties etc.`
+
+//how do we edit the end result?
+
+let graphic:IGraphic = CGRect(50,50).graphic

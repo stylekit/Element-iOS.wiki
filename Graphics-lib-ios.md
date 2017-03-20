@@ -18,9 +18,14 @@
 
 - init gradients via: NSColor.blue.to(.red)//gradient
 
-- init RectGraphic via: `CGRect(0,0,100,100).graphic.fill(.red).line(.blue,10)`
+- init RectGraphic via: `CGRect(0,0,100,100).graphic.fill(.red).stroke(.blue,10)`
 
 - init CircGraphic via: `CGEllipse(0,0,100,100).graphic`
 
 - init RoundRectGraphic via: `CGRect(0,0,100,100).graphic.fillet(20)`
 
+- init PolyLineGraphic via: `[CGPoint(0,0),CGPoint(50,50)].graphic.stroke(.redOrange,4)`
+
+- init PathGraphic via: `Path([.mt,.lt],[0,0,40,40]).graphic.stroke(.blue,10)`
+
+- init DropShadow via: CGRect(100,100).fill(.orange).dropShadow()//Blue rect with default dropshadow applied

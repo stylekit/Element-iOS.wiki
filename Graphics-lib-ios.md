@@ -40,3 +40,4 @@ graphic.dropShadow(.grey)//change dropShadow color to grey
 ## NOTES: 
 
 - you call .draw() at the end of graphic chains. draw() returns NSView that you can pass to addSubView
+

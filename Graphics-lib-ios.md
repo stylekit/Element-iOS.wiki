@@ -34,4 +34,9 @@
 
 //how do we edit the end result?
 
-let graphic:IGraphic = CGRect(50,50).graphic
+let graphic:IGraphic = CGRect(50,50).graphic.dropShadow()
+graphic.dropShadow(.grey)//change dropShadow color to grey
+
+## NOTES: 
+
+- you call .draw() at the end of graphic chains. draw() returns NSView that you can pass to addSubView

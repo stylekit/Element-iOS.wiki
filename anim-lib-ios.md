@@ -57,4 +57,6 @@ Animator(/*...*/){ val in
 
 - Then use your pathDivide equation. 👌
 
-### 
+### Animation manifest
+
+- A mixture of .svg and animation .xml see legacy documentation for this. 

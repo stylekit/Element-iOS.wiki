@@ -53,6 +53,8 @@ Animator(/*...*/){ val in
 
 - Use your P for T equation to find P on Path. 
 
-- You would need a lenOfCubicBezier equation. 
+- You would need a lenOfCubicBezier equation. (for even speed)
 
 - Then use your pathDivide equation. 👌
+
+### 

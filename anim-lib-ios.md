@@ -20,3 +20,5 @@ Animator(from:0,to:100,duration:0.5,easing:.easeOut){ val in
 - You also have LoopAnimator, Mover, Friction, Elastic etc. (Elastic is a RubberBand like spring solver)
 
 - You also have all the easing equations from Robert Penner. .easeOut, sineEaseOut, bounceBack etc etc.
+
+- `.onComplete .onFrame .onStop .onStart` 

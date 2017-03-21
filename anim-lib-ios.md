@@ -21,4 +21,10 @@ Animator(from:0,to:100,duration:0.5,easing:.easeOut){ val in
 
 - You also have all the easing equations from Robert Penner. .easeOut, sineEaseOut, bounceBack etc etc.
 
-- `.onComplete .onFrame .onStop .onStart` 
+- `.onComplete .onFrame .onStop .onStart` Are all callBack methods you can assign locally scoped handlers to. 
+
+- Unlike Animator for mac we should not use EventSender for Animator for iOS as people may want to use Animator but not EventSender (you can always ad-hock EventSender through extensions etc)
+
+- Animator should be a struct. 
+
+- Easing should be a protocol and the Robert Penner equations should simply be static functions in an extension extending Easing. So you can use the dot syntax: `.easeOut` (could even be enum)

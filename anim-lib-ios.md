@@ -4,8 +4,8 @@
 
 ```swift
 /**
- * Idea for Animator closure
- * Interruptible 60FPS animation
+ * Idea for Animator closure (curried?)
+ * Interruptible/Interactive 60FPS animation
  */
 let rect = addSubView(CGRect(50,50).fill(.green).draw())//adds a green rect to view via GraphicsLib 👌
 Animator(from:0,to:100,duration:0.5,easing:.easeOut){ val in 

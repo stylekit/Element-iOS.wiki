@@ -29,7 +29,7 @@ Animator(from:0,to:100,duration:0.5,easing:.easeOut){ val in
 
 - Easing should be a protocol and the Robert Penner equations should simply be static functions in an extension extending Easing. So you can use the dot syntax: `.easeOut` (could even be enum)
 
-### Chaining: ⛓
+### Chaining: ⛓ 
 
 ```swift
 Animator(/*...*/){ val in
@@ -60,3 +60,5 @@ Animator(/*...*/){ val in
 ### Animation manifest
 
 - A mixture of .svg and animation .xml see legacy documentation for this. 
+
+- Bridge AE anim doc to AnimLib manifest doc. (Future improvement)

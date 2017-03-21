@@ -46,7 +46,7 @@ Animator(/*...*/){ val in
 	/*Anim chain complete*/
 }
 
-/*And the entire anim chain is Interruptible, you can manipulate .y while the chain manipulates .x for instance 👌*/
+/*And the entire anim chain is Interruptible, you can manipulate .y while the chain manipulates .x for instance even .x for that matter 👌*/
 ```
 
 ### Follow path would be trivial to implement. 🐝

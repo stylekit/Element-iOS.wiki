@@ -1,4 +1,4 @@
-### Notes on anim lib for ios:
+### Notes on anim lib for ios: 📝
 
 - based on AnimLib for macOS
 
@@ -29,7 +29,7 @@ Animator(from:0,to:100,duration:0.5,easing:.easeOut){ val in
 
 - Easing should be a protocol and the Robert Penner equations should simply be static functions in an extension extending Easing. So you can use the dot syntax: `.easeOut` (could even be enum)
 
-### Chaining: 
+### Chaining: ⛓
 
 ```swift
 Animator(/*...*/){ val in
@@ -46,3 +46,13 @@ Animator(/*...*/){ val in
 
 /*And the entire anim chain is Interruptible, you can manipulate .y while the chain manipulates .x for instance 👌*/
 ```
+
+### Follow path would be trivial to implement. 🐝
+
+- Support for CubicBezier and PolyLine. Via CGPath. Even adjusting angle would be trivial. Just find a tangent at P for CubicBezier. 
+
+- Use your P for T equation to find P on Path. 
+
+- You would need a lenOfCubicBezier equation. 
+
+- Then use your pathDivide equation. 👌

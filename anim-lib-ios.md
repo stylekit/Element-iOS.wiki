@@ -28,3 +28,21 @@ Animator(from:0,to:100,duration:0.5,easing:.easeOut){ val in
 - Animator should be a struct. 
 
 - Easing should be a protocol and the Robert Penner equations should simply be static functions in an extension extending Easing. So you can use the dot syntax: `.easeOut` (could even be enum)
+
+### Chaining: 
+
+```swift
+Animator(/*...*/){ val in
+	/*animate stuff here*/
+}.onComplete{
+	/*anim completed*/	
+}.animate(/*...*/){
+	/*animate stuff here*/
+}.onFrame{ curFrame in
+	/*Frame animation here*/
+}.onComplete{
+	/*Anim chain complete*/
+}
+
+/*And the entire anim chain is Interruptible, you can manipulate .y while the chain manipulates .x for instance 👌*/
+```

@@ -41,7 +41,7 @@ graphic.dropShadow(.grey)//change dropShadow color to grey
 
 - you call .draw() at the end of graphic chains. draw() returns NSView that you can pass to addSubView
 
-- a special `addSubViewAndDraw(graphic)` 
+- a special `addSubView(graphic.draw()) -> IGraphic` draw() returns graphic. but addSubView adds graphic.view 👌
 
 - The graphic instance is always a struct with protocol extensions, and draw() returns NSView, also .graphic returns NSView.
 

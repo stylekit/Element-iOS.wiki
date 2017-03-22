@@ -62,3 +62,21 @@ protocol IGraphic{
 	//Appearance: beginFill() + applyLineStyle
 
 ```
+
+- Maybe move the Graphics method into protocol extensions that spans Appearance and Form. So that they can be used in svg and graphic lib. This should be fine as long as you call the right methods in the correct order. And make sure that you add the decorators in the correct order. DropShadow goes after other Appearance decorators etc.
+
+- How do you mix gradient and color on fill and line? I guess: Gradient extends Graphic and the forward if fill != gradient?
+
+- DropShadowGraphic is just concerned with doing the correct cgContext stuff to add inner and outer shadows. 
+
+```swift
+struct DropShadowGraphic{
+	var graphic:IGraphic
+	var dropShadow:DropShadow
+	fill(ctx:CGContext){
+		/*...*/
+	}
+}
+```
+
+- GradientGraphic

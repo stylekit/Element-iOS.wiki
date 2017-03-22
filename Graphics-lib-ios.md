@@ -73,7 +73,7 @@ protocol IGraphic{
 struct DropShadowGraphic{
 	var graphic:IGraphic
 	var dropShadow:DropShadow
-	fill(ctx:CGContext){
+	func fill(ctx:CGContext){
 		/*...*/
 	}
 }
@@ -83,3 +83,19 @@ CGRect().graphic().dropShadow().draw()/*<--alt init*/
 ```
 
 - GradientGraphic
+
+```swift
+struct GradientGraphic{
+	var graphic:IGraphic
+	var fillStyle:IFillStyle
+	var strokeStyle:IStrokeStyle
+	func fill(ctx;CGContext){
+		/*...*/
+	}
+	func stroke(ctx:CGContext){
+		/*...*/
+	}
+}
+GradientGraphic	(Graphic(),Gradient())/*<--Regular init*/
+CGRect().graphic().dropShadow().draw()/*<--alt init*/
+```

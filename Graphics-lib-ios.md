@@ -67,7 +67,7 @@ protocol IGraphic{
 
 - How do you mix gradient and color on fill and line? I guess: Gradient extends Graphic and the forward if fill != gradient?
 
-- DropShadowGraphic is just concerned with doing the correct cgContext stuff to add inner and outer shadows. 
+- DropShadowGraphic is just concerned with doing the correct CGContext stuff to add inner and outer shadows. 
 
 ```swift
 struct DropShadowGraphic{

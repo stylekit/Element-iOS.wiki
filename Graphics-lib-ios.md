@@ -77,6 +77,9 @@ struct DropShadowGraphic{
 		/*...*/
 	}
 }
+
+DropShadowGraphic(Graphic(),DropShadow())/*<--Regular init*/
+CGRect().graphic().dropShadow().draw()/*<--alt init*/
 ```
 
 - GradientGraphic

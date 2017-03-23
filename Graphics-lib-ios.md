@@ -37,6 +37,8 @@
 let graphic:IGraphic = CGRect(50,50).graphic.dropShadow()
 graphic.dropShadow(.grey)//change dropShadow color to grey
 
+- you should be able to use graphicslib with a custom calayer that you can set. this way you can avoid too many nsviews etc
+
 ## NOTES: 
 
 - you call .draw() at the end of graphic chains. draw() returns NSView that you can pass to addSubView

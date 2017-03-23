@@ -97,5 +97,22 @@ struct GradientGraphic{
 	}
 }
 GradientGraphic	(Graphic(),Gradient())/*<--Regular init*/
-CGRect().graphic().dropShadow().draw()/*<--alt init*/
+CGRect().graphic().fill(.redBlue).draw()/*<--alt init*/
+```
+
+- RectGraphic,EllipseGraphic
+
+```swift
+struct RectGraphic{
+	var graphic:IGraphic
+	var cgRect:CGRect/*CGSize should also be supported!?!?*/
+	func drawFill(ctx;CGContext){
+		/*...*/
+	}
+	func drawStroke(ctx;CGContext){
+		/*...*/
+	}
+}
+RectGraphic(Graphic(),CGRect())
+CGSize().graphic().draw()/*Alt init*/
 ```

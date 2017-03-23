@@ -9,3 +9,7 @@ if let c = v as? UITableViewCell {
     // ... if we get here, c is the cell
 }
 ```
+
+### TestField component:
+
+https://www.objc.io/issues/9-strings/string-rendering/

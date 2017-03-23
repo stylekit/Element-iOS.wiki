@@ -1,5 +1,7 @@
 ### Proposal for naming touch events for Element iOS
 
+http://www.raywenderlich.com/22174/how-to-make-a-gesture-driven-to-do-list-app-part-33
+
 ```swift
 /**
  * touchOver

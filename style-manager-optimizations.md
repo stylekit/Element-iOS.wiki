@@ -1,5 +1,7 @@
 ### Notes on implementing style-manager optimization:
 
+- BG-threaded (multi)
+
 - Binary search
 
 - Binary search trees

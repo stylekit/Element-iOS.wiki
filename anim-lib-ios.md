@@ -8,7 +8,7 @@
  * NOTE: This syntax creates a rect and animates it in just 2 lines of code 😍😍😍
  * Interruptible/Interactive 60FPS animation
  */
-let rect = addSubView(CGRect(50,50).fill(.blue).draw())//adds a green rect to view via GraphicsLib 👌
+let rect = addSubView(CGRect(50,50).fill(.blue).draw())//adds a green rect to view via GraphicsLib 2.0 👌
 Animator(from:0,to:100,duration:0.5,easing:.easeOut){ val in 
 	let color:NSColor = .blue.interpolate(.red,val/100)
 	rect.fill = Fill(color)

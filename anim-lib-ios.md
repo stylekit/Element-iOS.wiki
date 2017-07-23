@@ -65,3 +65,5 @@ Animator(/*...*/){ val in
 
 - Bridge AE anim doc to AnimLib manifest doc. (Future improvement)
 
+- Animator divides it's strength between ease-of use, customizable and being a powerful animation framework
+

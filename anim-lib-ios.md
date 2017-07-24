@@ -65,5 +65,5 @@ Animator(/*...*/){ val in
 
 - Bridge AE anim doc to AnimLib manifest doc. (Future improvement)
 
-- Animator is an attempt to strike a balance between ease-of use, customizability and being a powerful animation framework bboth in terms of features and performace. 
+- Animator is an attempt to strike a balance between 4 pillars: Ease-of use, Customizability, Features and Performance. 
 

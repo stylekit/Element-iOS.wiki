@@ -49,6 +49,19 @@ Animator(/*...*/){ val in
 /*And the entire anim chain is Interruptible, you can manipulate .y while the chain manipulates .x for instance even .x for that matter 👌*/
 ```
 
+```swift
+//And the same chaining for bg/main thread tasks: 
+SomeSerialQueue().bg { () -> () in
+  println("Background 1, thread = \(NSThread.currentThread())")
+}.main { () -> () in
+  println("Main 1, thread = \(NSThread.currentThread())")
+}.bg { () -> () in
+  println("Background 2, thread = \(NSThread.currentThread())")
+}.main { () -> () in
+  println("Main 2, thread = \(NSThread.currentThread())")
+}.start()
+```
+
 ### Follow path would be trivial to implement. 🐝
 
 - Support for CubicBezier and PolyLine. Via CGPath. Even adjusting angle would be trivial. Just find a tangent at P for CubicBezier. 

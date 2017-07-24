@@ -62,6 +62,23 @@ SomeSerialQueue().bg { () -> () in
 }.start()
 ```
 
+### Animation patters 
+
+This may be added ad-hock. 
+fade in/out, zoom in/out, flip, pop, shake, rotate, move etc.
+
+And maybe something like the bellow
+```swift
+view.animate(.squeezeFade(way: .in, direction: .down))
+.then(.pop(repeatCount: 1))
+.then(.shake(repeatCount: 1))
+.then(.squeeze(way: .in, direction: .down))
+.then(.wobble(repeatCount: 1))
+.then(.flip(along: .x))
+.then(.flip(along: .y))
+.then(.slideFade(way: .out, direction: .down))
+```
+
 ### Follow path would be trivial to implement. 🐝
 
 - Support for CubicBezier and PolyLine. Via CGPath. Even adjusting angle would be trivial. Just find a tangent at P for CubicBezier. 
